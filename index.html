@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Чёрный Мох | Лесная гостиница — тишина, лес, уединение</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.10.3/sql-wasm.js"></script>
+</head>
+<body>
+
+<header>
+    <div class="navbar">
+        <div class="logo" id="logoHome">Чёрный Мох</div>
+        <div class="menu-toggle" id="mobile-menu"><i class="fas fa-bars"></i></div>
+        <ul class="nav-links" id="nav-links">
+            <li><a data-page="home">Главная</a></li>
+            <li><a data-page="rooms">Номера</a></li>
+            <li><a data-page="services">Услуги</a></li>
+            <li><a data-page="gallery">Галерея</a></li>
+            <li><a data-page="reviews">Отзывы</a></li>
+            <li><a data-page="faq">Вопросы</a></li>
+            <li><a data-page="contact">Контакты</a></li>
+        </ul>
+    </div>
+</header>
+
+<main id="app">
+    <div id="page-home" class="page active-page">
+        <div class="hero-slider" id="heroSlider">
+            <div class="hero-slides-container" id="heroSlidesContainer">
+                <div class="hero-slide active" style="background-image: url('https://sun9-24.userapi.com/s/v1/ig2/ah1T6aSjDhkQQfDVNqQZj91cdhND8vXvtkTU_rXJtV6z4BSf5S_wa7ROVJkpOP5nlmWa3z4AXOSLHCNGabzKyHHl.jpg?quality=95&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1024x1024&from=bu&u=p1IrDIx76m6QEM3jXxhUUYJfJwijxxajm0n9KR33KUQ&cs=1024x0'); background-size: cover; background-position: center;">
+                    <div class="hero-overlay"></div>
+                    <div class="container">
+                        <div class="hero-content">
+                            <div class="hero-badge">Глубокий лес</div>
+                            <h1 class="section-title" style="font-size: 3.5rem;">Гостиница в сердце векового леса</h1>
+                            <p class="text-block text-left" style="margin-bottom: 30px;">Затерянные избы среди сосен и елей. Дровяные печи, баня по-чёрному, полная тишина и звёзды над головой.</p>
+                            <div><button data-modal="booking" class="btn btn-primary">Забронировать избу</button><a data-page="contact" class="btn btn-outline" style="margin-left: 10px;">Связаться</a></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-slide" style="background-image: url('https://s3.twcstorage.ru/generations/generations/7279975/9638b21f2f4e3090731f633ea644f7a0c761282e06ecfcbd798ba05b9231fb79.png'); background-size: cover; background-position: center;">
+                    <div class="hero-overlay"></div>
+                    <div class="container">
+                        <div class="hero-content">
+                            <div class="hero-badge">Абсолютная тишина</div>
+                            <h1 class="section-title" style="font-size: 3.5rem;">Только лес и вы</h1>
+                            <p class="text-block text-left" style="margin-bottom: 30px;">Никакого городского шума. Только пение птиц, треск дров в печи и мерцание звёзд.</p>
+                            <div><button data-modal="booking" class="btn btn-primary">Выбрать домик</button></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-slide" style="background-image: url('https://sun9-58.userapi.com/s/v1/ig2/-WAEKYaaF-1Dh4kmvzt4zTe-v2XGjrq9U2GyYLP9kmQu0mTg4Z67PFsauzDdc8mBT7VngUtfM9l7emwEWCpnZ7Gz.jpg?quality=95&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1024x1024&from=bu&u=uc6aThp6k00rlIX0Hmetud_CuKhLwibJqrDvqEfG-eY&cs=1024x0'); background-size: cover; background-position: center;">
+                    <div class="hero-overlay"></div>
+                    <div class="container">
+                        <div class="hero-content">
+                            <div class="hero-badge">Сказочная зима</div>
+                            <h1 class="section-title" style="font-size: 3.5rem;">Уют и тепло среди снегов</h1>
+                            <p class="text-block text-left" style="margin-bottom: 30px;">Зимняя сказка: пушистый снег, жаркая печь, баня по-чёрному и горячий травяной чай.</p>
+                            <div><button data-modal="booking" class="btn btn-primary">Забронировать</button></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-slide" style="background-image: url('https://sun9-87.userapi.com/s/v1/ig2/p9xRPn5GofFLypDcSgh0ATzX0sBAo4OiwRRdKjpGLAZsYP7QyWI8KZAqfbQw41mbvgq-ZUk8mub2i9Gmw_ie9W40.jpg?quality=95&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1024x1024&from=bu&u=OPAPZnJeeZydh2gn-liusPHPPvdmgaIccTiv66LvtTg&cs=1024x0'); background-size: cover; background-position: center;">
+                    <div class="hero-overlay"></div>
+                    <div class="container">
+                        <div class="hero-content">
+                            <div class="hero-badge">Золотая осень</div>
+                            <h1 class="section-title" style="font-size: 3.5rem;">Лес в багрянце и золоте</h1>
+                            <p class="text-block text-left" style="margin-bottom: 30px;">Осенний лес — время тишины, грибов и уютных вечеров у печи.</p>
+                            <div><button data-modal="booking" class="btn btn-primary">Приехать осенью</button></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="slider-nav" id="heroDots"></div>
+        </div>
+
+        <div class="marquee-after-slider">
+            <div class="marquee-content">
+                <span>Добро пожаловать в Чёрный Мох</span><span>•</span>
+                <span>Тишина и вековые сосны</span><span>•</span>
+                <span>Баня по-чёрному</span><span>•</span>
+                <span>Звёзды над головой</span><span>•</span>
+                <span>Нет вайфая — есть жизнь</span><span>•</span>
+                <span>Дровяные печи</span><span>•</span>
+                <span>Лесные тропы</span><span>•</span>
+                <span>Добро пожаловать в Чёрный Мох</span><span>•</span>
+                <span>Тишина и вековые сосны</span><span>•</span>
+            </div>
+        </div>
+
+        <section class="section-forest">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-sub">живые кадры леса</div>
+                    <h2 class="section-title">Лес в каждом ракурсе</h2>
+                    <p class="text-block">Уникальные фотографии, передающие атмосферу места. Листайте галерею — каждое изображение оживает при наведении.</p>
+                </div>
+                <div class="forest-slider-container">
+                    <div class="forest-slider-track" id="forestSliderTrack"></div>
+                    <button class="forest-slider-btn forest-prev" id="forestPrev"><i class="fas fa-chevron-left"></i></button>
+                    <button class="forest-slider-btn forest-next" id="forestNext"><i class="fas fa-chevron-right"></i></button>
+                    <div class="forest-dots" id="forestDots"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-moss">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-sub">о нас</div>
+                    <h2 class="section-title">Лес, который слышит</h2>
+                </div>
+                <div class="text-block">Гостиница «Чёрный Мох» расположена в глубине карельских лесов, вдали от автомобильных дорог и линий электропередач. Здесь нет городского шума, зато есть вековые сосны, чистый воздух, наполненный ароматом хвои и мха, и абсолютная тишина, которую нарушает только пение птиц да треск дров в печи. Гостиница работает круглый год, и каждый сезон здесь по-своему прекрасен.</div>
+                <div class="feature-list">
+                    <div class="feature-item"><strong>12 км</strong> от ближайшей дороги — полное уединение</div>
+                    <div class="feature-item"><strong>4 сезона</strong> — каждый красив по-своему</div>
+                    <div class="feature-item"><strong>100%</strong> натуральные материалы</div>
+                    <div class="feature-item"><strong>Своя баня</strong> у каждого домика</div>
+                    <div class="feature-item"><strong>Нет вайфая</strong> — время для себя</div>
+                    <div class="feature-item"><strong>Дрова</strong> в неограниченном количестве</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-warm">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-sub">события и впечатления</div>
+                    <h2 class="section-title">Что вас ждёт в лесу</h2>
+                </div>
+                <div class="events-grid">
+                    <div class="event-card"><i class="fas fa-moon"></i><h3>Ночь у костра</h3><p>Вечерние посиделки у большого костра с гитарой, травяным чаем и рассказами о лесных тайнах.</p></div>
+                    <div class="event-card"><i class="fas fa-tree"></i><h3>Медвежьи тропы</h3><p>Экскурсия с егерем по следам лесных обитателей.</p></div>
+                    <div class="event-card"><i class="fas fa-hand-sparkles"></i><h3>Мастерская трав</h3><p>Сбор и заваривание лесных трав. Секреты старинных рецептов.</p></div>
+                    <div class="event-card"><i class="fas fa-snowflake"></i><h3>Зимняя сказка</h3><p>Катание на санях, лыжные прогулки, купание в проруби и горячая баня.</p></div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <div id="page-rooms" class="page"><section class="section-warm"><div class="container"><div class="section-header"><div class="section-sub">наши избы</div><h2 class="section-title">Три лица лесного дома</h2><p class="text-block">Каждый домик — это отдельная вселенная. От уютной мансарды для двоих до просторного дома с собственной баней.</p></div><div class="rooms-grid" id="roomsGrid"></div></div></section></div>
+    <div id="page-services" class="page"><section class="section-forest"><div class="container"><div class="section-header"><div class="section-sub">лесные радости</div><h2 class="section-title">Чем заняться в тишине</h2><p class="text-block">Мы не пытаемся развлекать — мы создаём условия, чтобы вы сами нашли свой ритм.</p></div><div class="amenities-grid" id="amenitiesGrid"></div></div></section></div>
+    
+    <div id="page-gallery" class="page">
+        <section class="section-moss">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-sub">наша территория</div>
+                    <h2 class="section-title">Лесной хутор «Чёрный Мох»</h2>
+                    <p class="text-block">30 гектаров векового леса, три избы у ручья, своя баня у каждого домика, большая поляна для костра и звёздное небо без городской засветки. Здесь нет асфальта и бетона — только земля, мох, дерево и тишина.</p>
+                </div>
+                <div class="gallery-grid" id="forestGallery"></div>
+            </div>
+        </section>
+    </div>
+
+    <div id="page-reviews" class="page"><section class="section-warm"><div class="container"><div class="section-header"><div class="section-sub">голоса гостей</div><h2 class="section-title">Истории тех, кто уходил в глушь</h2><p class="text-block">Люди, которые уезжали к нам на неделю, а оставались на месяц. Или возвращались снова и снова.</p></div><div class="reviews-slider-container"><div class="reviews-track" id="reviewsTrack"></div><button class="slider-btn slider-prev" id="sliderPrev"><i class="fas fa-chevron-left"></i></button><button class="slider-btn slider-next" id="sliderNext"><i class="fas fa-chevron-right"></i></button><div class="slider-dots" id="sliderDots"></div></div></div></section></div>
+    <div id="page-faq" class="page"><section class="section-moss"><div class="container"><div class="section-header"><div class="section-sub">ответы на вопросы</div><h2 class="section-title">Часто задаваемые вопросы</h2><p class="text-block">Всё, что вы хотели знать о нашем лесном убежище</p></div><div class="faq-grid" id="faqGrid"></div></div></section></div>
+    <div id="page-contact" class="page"><section class="section-dark"><div class="container"><div class="section-header"><div class="section-sub">как найти лес</div><h2 class="section-title">Дорога, которая ведёт к тишине</h2><p class="text-block">Мы не на картах, потому что специально прячемся от толп. Но мы с радостью расскажем дорогу. Напишите или позвоните — и лес откроется.</p><button data-modal="booking" class="btn btn-primary">Забронировать сейчас</button></div></div></section><section><div class="container"><div class="footer-grid"><div class="footer-col"><h3 style="color:#D9A56C;">Контакты</h3><p><i class="fas fa-map-marker-alt"></i> Карелия, Лахденпохский р-н, урочище Чёрный Мох</p><p><i class="fas fa-phone-alt"></i> +7 (921) 888-12-34</p><p><i class="fas fa-envelope"></i> les@cherniy-moh.ru</p><p><i class="fab fa-whatsapp"></i> +7 (921) 888-12-34 (WhatsApp)</p></div><div class="footer-col"><h3 style="color:#D9A56C;">Как добраться</h3><p>Ближайший город — Лахденпохья (45 км). Трансфер на УАЗике — 1500 ₽. Можно на своём внедорожнике — вышлем координаты.</p></div><div class="footer-col"><h3 style="color:#D9A56C;">Когда лучше ехать</h3><p>Лето — грибы, ягоды, белые ночи. Осень — золотой лес. Зима — сказочные сугробы. Весна — пробуждение природы.</p></div></div></div></section></div>
+</main>
+
+<div class="scroll-top" id="scrollTopBtn"><i class="fas fa-arrow-up"></i></div>
+
+<div id="bookingModal" class="modal"><div class="modal-content"><span class="modal-close close-booking">&times;</span><h3 style="font-family: 'Cormorant Garamond';">Чёрный Мох</h3><p>Заполните форму — и лес примет вас</p><form id="bookingForm"><div class="form-group"><label>Имя</label><input type="text" id="guestName" required></div><div class="form-group"><label>Телефон</label><input type="text" id="guestPhone" required></div><div class="form-group"><label>Дом</label><select id="roomSelect"><option>Изба у ручья</option><option>Дом лесника</option><option>Мансарда со звездами</option></select></div><div class="form-group"><label>Дата заезда</label><input type="date" required></div><div class="form-group"><label>Дата отъезда</label><input type="date" required></div><button type="submit" class="modal-btn">Отправить заявку</button></form></div></div>
+<div id="welcomeModal" class="modal"><div class="modal-content"><span class="modal-close close-welcome">&times;</span><h3 style="text-align:center;">Добро пожаловать в Чёрный Мох</h3><p style="text-align:center;">Затерянная гостиница в глубине карельских лесов. Здесь нет суеты — только вековые сосны, треск дров в печи и звёзды над головой.</p><div style="display:flex; gap:12px; justify-content:center; margin-top:20px;"><button class="btn btn-primary" id="welcomeExploreBtn">Исследовать лес</button><button class="btn btn-outline" id="welcomeBookBtn">Забронировать домик</button></div></div></div>
+
+<footer><div class="container"><div class="footer-grid"><div class="footer-col"><h4>Чёрный Мох</h4><p>Гостиница в глубине карельских лесов. Никакого вайфая, только дрова, тишина и звёзды.</p></div><div class="footer-col"><h4>Навигация</h4><p><a data-page="home" style="cursor:pointer;">Главная</a></p><p><a data-page="rooms" style="cursor:pointer;">Номера</a></p><p><a data-page="services" style="cursor:pointer;">Услуги</a></p><p><a data-page="gallery" style="cursor:pointer;">Галерея</a></p><p><a data-page="reviews" style="cursor:pointer;">Отзывы</a></p><p><a data-page="faq" style="cursor:pointer;">Вопросы</a></p><p><a data-page="contact" style="cursor:pointer;">Контакты</a></p></div><div class="footer-col"><h4>Мы в соцсетях</h4><div class="social-links"><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-telegram"></i></a><a href="#"><i class="fab fa-vk"></i></a></div><p style="margin-top: 20px;">Подписывайтесь — показываем лесную жизнь.</p></div></div><div class="copyright"><p>2026 Гостиница «Чёрный Мох» — лес, тишина, настоящий дом.</p></div></div></footer>
+
+<script src="./script.js"></script>
+<script>
+// ========== SQLite БАЗА ДАННЫХ ==========
+let db = null;
+let dbReady = false;
+
+async function initDatabase() {
+    const statusDiv = document.getElementById('dbStatus');
+    if (!statusDiv) {
+        // Создаём индикатор если его нет
+        const div = document.createElement('div');
+        div.id = 'dbStatus';
+        div.style.cssText = 'position: fixed; bottom: 100px; right: 20px; background: rgba(0,0,0,0.7); padding: 6px 12px; border-radius: 20px; font-size: 10px; font-family: monospace; color: #D9A56C; z-index: 999;';
+        div.textContent = ' Загрузка SQLite...';
+        document.body.appendChild(div);
+    }
+    
+ 
+
+// Функция для сохранения брони
+function saveBookingToDB(name, phone, room, checkIn, checkOut) {
+    if (!dbReady || !db) {
+        console.log('БД не готова, сохраняем в localStorage');
+        // Резервное сохранение в localStorage
+        const bookings = JSON.parse(localStorage.getItem('bookings') || '[]');
+        bookings.push({
+            id: Date.now(),
+            guest_name: name,
+            guest_phone: phone,
+            room_name: room,
+            check_in: checkIn,
+            check_out: checkOut,
+            created_at: new Date().toISOString()
+        });
+        localStorage.setItem('bookings', JSON.stringify(bookings));
+        return false;
+    }
+    
+    try {
+        db.run(`INSERT INTO bookings (guest_name, guest_phone, room_name, check_in, check_out, created_at) VALUES (?, ?, ?, ?, ?, ?)`, 
+                [name, phone, room, checkIn, checkOut, new Date().toISOString()]);
+        const count = db.exec("SELECT COUNT(*) FROM bookings")[0].values[0][0];
+        const statusDiv = document.getElementById('dbStatus');
+        if (statusDiv) statusDiv.textContent = ` БД: ${count} бронирований`;
+        console.log(' Новая запись в БД:', {name, phone, room, checkIn, checkOut});
+        return true;
+    } catch (error) {
+        console.error('Ошибка записи в БД:', error);
+        return false;
+    }
+}
+
+// ПЕРЕОПРЕДЕЛЯЕМ ОТПРАВКУ ФОРМЫ
+document.addEventListener('DOMContentLoaded', function() {
+    const bookingForm = document.getElementById('bookingForm');
+    if (bookingForm) {
+        // Убираем старые обработчики
+        const newForm = bookingForm.cloneNode(true);
+        bookingForm.parentNode.replaceChild(newForm, bookingForm);
+        
+        newForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            const name = document.getElementById('guestName')?.value || '';
+            const phone = document.getElementById('guestPhone')?.value || '';
+            const room = document.getElementById('roomSelect')?.value || '';
+            const dates = document.querySelectorAll('#bookingForm input[type="date"]');
+            const checkIn = dates[0]?.value || '';
+            const checkOut = dates[1]?.value || '';
+            
+            if (!name || !phone) {
+                alert(" Пожалуйста, заполните имя и телефон");
+                return;
+            }
+            
+            const saved = saveBookingToDB(name, phone, room, checkIn, checkOut);
+            
+            if (saved) {
+                alert(` Бронь сохранена в базу данных SQLite!\n\nИмя: ${name}\nДом: ${room}\nДаты: ${checkIn} — ${checkOut}\n\nПроверьте консоль (F12) для просмотра всех данных.`);
+            } else if (localStorage.getItem('bookings')) {
+                alert(` Бронь сохранена в localStorage (резервное хранилище)!\n\nИмя: ${name}\nДом: ${room}\nДаты: ${checkIn} — ${checkOut}`);
+            } else {
+                alert(` Бронь принята, но БД ещё загружается. Данные сохранены временно.\n\nИмя: ${name}\nДом: ${room}`);
+            }
+            
+            document.getElementById('bookingModal').style.display = 'none';
+            newForm.reset();
+        });
+    }
+});
+
+// Функция просмотра всех броней (вызвать в консоли: showBookings())
+window.showBookings = function() {
+    if (dbReady && db) {
+        const result = db.exec("SELECT * FROM bookings");
+        console.table(result[0]?.values || []);
+        alert(`Всего броней в БД: ${result[0]?.values?.length || 0}\nСмотрите консоль (F12)`);
+    } else {
+        const bookings = JSON.parse(localStorage.getItem('bookings') || '[]');
+        console.table(bookings);
+        alert(`Всего броней в localStorage: ${bookings.length}\nСмотрите консоль (F12)`);
+    }
+};
+
+// ЗАПУСК БД
+initDatabase();
+</script>
+</body>
+</html>
